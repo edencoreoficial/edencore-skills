@@ -9,17 +9,41 @@ que o agente carrega quando a tarefa pede.
 
 | Skill | O que faz | Feita para |
 |---|---|---|
-| [agent-software-engineer](plugins/edencore-dev/skills/agent-software-engineer/SKILL.md) | Engenheiro de software full-stack: entrevista sobre o plano, implementa com testes, depura, revisa e entrega com prova | Claude Code |
+| [agent-software-engineer](plugins/edencore-dev/skills/agent-software-engineer/SKILL.md) | Engenheiro de software full-stack: entrevista sobre o plano, implementa com testes, depura, revisa e entrega com prova | Claude Code e chat do claude.ai |
 
 As instruções das skills estão em português. O agente responde no idioma de quem pede.
+
+## O que a agent-software-engineer faz
+
+É um engenheiro de software sênior para projetos de back-end e front-end. Ela:
+
+- **Entrevista** você sobre o plano antes de construir, quando a ideia é vaga ou o projeto é grande.
+- **Planeja e implementa** em fatias pequenas, com testes.
+- **Depura** reproduzindo a falha antes de corrigir.
+- **Revisa código** procurando falhas de segurança, de dados e casos de borda.
+- **Entrega com prova:** roda o que fez e diz o que não verificou.
+- **Pergunta antes** de apagar dados, fazer commit ou push, ou publicar.
+
+## Como baixar pelo Claude
+
+Pelo aplicativo ou pelo [claude.ai/customize/plugins](https://claude.ai/customize/plugins):
+
+1. Abra **Plugins**.
+2. Clique em **Adicionar** > **Adicionar marketplace**.
+3. Informe `edencoreoficial/edencore-skills`.
+4. Abra o plugin **Edencore dev** e clique em **Adicionar**.
+5. Em uma conversa ou sessão nova, digite `/agent-software-engineer` seguido do seu pedido.
+
+Este é o marketplace da própria EdenCore. O plugin não está no diretório oficial do Claude, por
+isso é preciso informar o endereço no passo 3.
 
 ## Onde funciona
 
 | Ambiente | Situação | Como instalar |
 |---|---|---|
-| Claude Code no seu computador | Uso principal | [Plugin](#instalar-no-claude-code) ou [cópia manual](#cópia-manual) |
-| Claude Code na nuvem (claude.ai/code e threads de Projetos) | Não testado | [Nuvem e claude.ai](#nuvem-e-claudeai) |
-| Chat do claude.ai | Não testado | [Nuvem e claude.ai](#nuvem-e-claudeai) |
+| Chat do claude.ai | Testado com o plugin | [Pelo Claude](#como-baixar-pelo-claude) |
+| Claude Code no seu computador | Testado | [Plugin](#instalar-no-claude-code) ou [cópia manual](#cópia-manual) |
+| Claude Code na nuvem (claude.ai/code e threads de Projetos) | Não testado | [Nuvem](#nuvem) |
 | Outros agentes que leem `SKILL.md` | Não testado | Depende da ferramenta |
 
 ## Instalar no Claude Code
@@ -77,29 +101,16 @@ cp -r edencore-skills/plugins/edencore-dev/skills/agent-software-engineer ~/.cla
 
 Para usar em um só projeto, copie a pasta para `.claude/skills/` dentro dele.
 
-## Nuvem e claude.ai
+## Nuvem
 
-Sessões na nuvem não carregam plugins nem skills instalados no seu computador. Os caminhos
-abaixo seguem a documentação e ainda não foram testados com este repositório.
+Sessões do Claude Code na nuvem não carregam o que está instalado só no seu computador. Os
+caminhos abaixo seguem a documentação e ainda não foram testados com este repositório.
 
-### Pela sua conta
+- **Pela sua conta:** siga [Como baixar pelo Claude](#como-baixar-pelo-claude) e abra uma sessão nova.
+- **Por repositório:** copie a pasta da skill para `.claude/skills/` do seu projeto e faça commit.
 
-1. Abra [claude.ai/customize/plugins](https://claude.ai/customize/plugins).
-2. Clique em **Add** > **Add marketplace** > **Add from a repository**.
-3. Informe `edencoreoficial/edencore-skills`.
-4. Instale o plugin **edencore-dev**.
-5. Abra uma sessão nova e digite `/edencore-dev:agent-software-engineer`.
-
-O que é adicionado à conta também pode aparecer no Claude Code do seu computador. Se você já
-usa a cópia manual, apague uma das duas para não ter a skill em dobro.
-
-Se o plugin não aparecer na nuvem, compacte a pasta `agent-software-engineer` em um ZIP e envie
-pela área de skills do claude.ai. Se o envio recusar o campo `argument-hint`, apague essa linha
-do `SKILL.md`.
-
-### Por repositório
-
-Copie a pasta da skill para `.claude/skills/` do seu projeto e faça commit.
+O plugin adicionado à conta também pode aparecer no Claude Code do seu computador. Se você usa
+a cópia manual, mantenha só uma das duas.
 
 ## Antes de instalar qualquer skill
 
