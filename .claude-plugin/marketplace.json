@@ -9,7 +9,7 @@
     {
       "name": "edencore-dev",
       "source": "./plugins/edencore-dev",
-      "description": "Skills de desenvolvimento de software da EdenCore",
+      "description": "Skills de desenvolvimento de software da EdenCore, por Daniel Selbach",
       "displayName": "EdenCore Dev",
       "author": {
         "name": "EdenCore (Daniel Selbach)",
