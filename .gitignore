@@ -1,0 +1,4 @@
+*.zip
+*.skill
+.env
+.claude/settings.local.json
