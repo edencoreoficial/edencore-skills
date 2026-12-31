@@ -1,8 +1,12 @@
 {
   "name": "edencore-dev",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Skills de desenvolvimento de software da EdenCore",
-  "author": { "name": "EdenCore", "url": "https://github.com/edencoreoficial" },
+  "author": {
+    "name": "EdenCore (Daniel Selbach)",
+    "url": "https://github.com/edencoreoficial"
+  },
   "repository": "https://github.com/edencoreoficial/edencore-skills",
-  "license": "MIT"
+  "license": "MIT",
+  "displayName": "EdenCore Dev"
 }

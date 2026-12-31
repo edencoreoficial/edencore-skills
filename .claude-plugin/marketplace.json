@@ -1,12 +1,20 @@
 {
   "name": "edencore",
-  "owner": { "name": "EdenCore", "url": "https://github.com/edencoreoficial" },
+  "owner": {
+    "name": "EdenCore",
+    "url": "https://github.com/edencoreoficial"
+  },
   "description": "Skills da EdenCore para Claude Code",
   "plugins": [
     {
       "name": "edencore-dev",
       "source": "./plugins/edencore-dev",
-      "description": "Skills de desenvolvimento de software da EdenCore"
+      "description": "Skills de desenvolvimento de software da EdenCore",
+      "displayName": "EdenCore Dev",
+      "author": {
+        "name": "EdenCore (Daniel Selbach)",
+        "url": "https://github.com/edencoreoficial"
+      }
     }
   ]
 }
