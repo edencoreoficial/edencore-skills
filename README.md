@@ -79,11 +79,27 @@ Para usar em um só projeto, copie a pasta para `.claude/skills/` dentro dele.
 
 ## Nuvem e claude.ai
 
-Sessões na nuvem não leem a pasta `~/.claude/skills` do seu computador. Há dois caminhos:
+Sessões na nuvem não carregam plugins nem skills instalados no seu computador. Os caminhos
+abaixo seguem a documentação e ainda não foram testados com este repositório.
 
-- **Por repositório:** copie a pasta da skill para `.claude/skills/` do seu projeto e faça commit.
-- **Pela sua conta:** compacte a pasta `agent-software-engineer` em um ZIP e envie na área de
-  skills do claude.ai. Se o envio recusar o campo `argument-hint`, apague essa linha do `SKILL.md`.
+### Pela sua conta
+
+1. Abra [claude.ai/customize/plugins](https://claude.ai/customize/plugins).
+2. Clique em **Add** > **Add marketplace** > **Add from a repository**.
+3. Informe `edencoreoficial/edencore-skills`.
+4. Instale o plugin **edencore-dev**.
+5. Abra uma sessão nova e digite `/edencore-dev:agent-software-engineer`.
+
+O que é adicionado à conta também pode aparecer no Claude Code do seu computador. Se você já
+usa a cópia manual, apague uma das duas para não ter a skill em dobro.
+
+Se o plugin não aparecer na nuvem, compacte a pasta `agent-software-engineer` em um ZIP e envie
+pela área de skills do claude.ai. Se o envio recusar o campo `argument-hint`, apague essa linha
+do `SKILL.md`.
+
+### Por repositório
+
+Copie a pasta da skill para `.claude/skills/` do seu projeto e faça commit.
 
 ## Antes de instalar qualquer skill
 
